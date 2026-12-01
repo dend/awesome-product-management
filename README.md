@@ -572,6 +572,8 @@ Technical perspectives on product development and engineering practices.
 
 ## Additional resources
 
+- [APM List](https://apmlist.org/) - A useful resource for aspiring product managers.
+
 - [Stratechery by Ben Thompson](https://stratechery.com/) - Product and strategy insights from the industry.
 - [Mobbin](https://mobbin.design/) - Hand-picked collection of mobile app design patterns.
 - [Marketing for Engineers](https://github.com/goabstract/Marketing-for-Engineers) - A handy guide on growing marketing skills for folks with engineering backgrounds.
