@@ -299,6 +299,10 @@ Screeb is a product-led user research platform helping product teams to build be
 | URL       | https://screeb.app                 |
 
 
+#### SCOUT
+
+[SCOUT](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=github&utm_medium=referral&utm_campaign=gops_awesome_pm) is a synthetic user research workbench that tests SaaS pricing pages, landing copy, and feature specs against skeptical, Census-grounded North American buyer personas before launch, returning structured friction logs and willingness-to-pay scorecards (plus a free Mom-Test Study Planner and Claude Code / Cursor MCP server).
+
 ### OKRs & Outcome Tracking
 Track team goals and outcomes, not just output. These tools help PMs maintain focus on measurable impact.
 
