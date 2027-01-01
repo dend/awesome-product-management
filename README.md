@@ -298,6 +298,11 @@ Screeb is a product-led user research platform helping product teams to build be
 | Platform  | Web                                |
 | URL       | https://screeb.app                 |
 
+#### Feedvote
+
+[Feedvote](https://feedvote.app) is a customer feedback board, public roadmap, and changelog tool with 2-way GitHub, Linear, and Jira sync, embeddable widgets, and RSS feeds.
+
+
 
 ### OKRs & Outcome Tracking
 Track team goals and outcomes, not just output. These tools help PMs maintain focus on measurable impact.
