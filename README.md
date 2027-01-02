@@ -199,6 +199,16 @@ Get work done with collaborative task lists, notes and video chat. Taskade is be
 | URL       | https://www.taskade.com                                            |
 
 
+#### prdmanager
+
+Agents made code cheap; knowing what to build, and why, is still hard. prdmanager keeps the chain from business case to commit, so agents build with the reason in front of them and teams see who is working on what.
+
+| Attribute | Details |
+| --------- | ------- |
+| Cost      | Free, open source (Apache-2.0), self-hosted |
+| Platform  | Web |
+| URL       | https://github.com/centurionhq/prdmanager |
+
 ### Design & Prototyping
 Design interfaces and prototypes to visualize and test user experiences before development begins.
 
